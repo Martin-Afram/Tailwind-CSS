@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dentacare</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans scroll-smooth">
+
+  <!--  NAVBAR  -->
+  <header class="bg-[#1e3a8a] text-white fixed w-full z-50 shadow">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      
+      <h1 class="text-2xl font-bold">DENTACARE</h1>
+
+      <nav class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="#home" class="hover:text-blue-300">Home</a>
+        <a href="#about" class="hover:text-blue-300">About</a>
+        <a href="#services" class="hover:text-blue-300">Services</a>
+        <a href="#doctors" class="hover:text-blue-300">Doctors</a>
+        <a href="#blog" class="hover:text-blue-300">Blog</a>
+        <a href="#contact" class="hover:text-blue-300">Contact</a>
+      </nav>
+
+      <a href="#contact" class="bg-blue-500 hover:bg-blue-600 px-6 py-2 rounded-full font-semibold">
+        Make an Appointment
+      </a>
+    </div>
+  </header>
+
+  <!--  HERO -->
+  <section id="home" class="relative h-screen flex items-center bg-cover bg-center"
+    style="background-image: url('ChatGPT\ Image\ Apr\ 10\,\ 2026\,\ 01_22_06\ AM.png');">
+
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 text-white mt-20">
+      <h2 class="text-4xl md:text-6xl font-bold mb-6 max-w-3xl">
+        Modern Dentistry in a Calm Environment
+      </h2>
+
+      <p class="text-lg md:text-xl mb-8 max-w-2xl text-gray-200">
+        A small river named Duden flows by their place, providing a serene backdrop for your dental care.
+      </p>
+    </div>
+  </section>
+
+  <!--  ABOUT  -->
+  <section id="about" class="py-20 bg-white text-center">
+    <h2 class="text-4xl font-bold mb-6">About Us</h2>
+    <p class="max-w-3xl mx-auto text-gray-600">
+      We are committed to delivering high-quality dental care in a calm, modern, and friendly environment. Our experienced team ensures every patient feels comfortable and confident.
+    </p>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="services" class="py-20 bg-gray-100 text-center">
+    <h2 class="text-4xl font-bold mb-10">Our Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">Teeth Cleaning</h3>
+        <p class="text-gray-600">Professional cleaning to maintain oral hygiene.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">Dental Implants</h3>
+        <p class="text-gray-600">Permanent solutions for missing teeth.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+        <h3 class="text-xl font-semibold mb-2">Teeth Whitening</h3>
+        <p class="text-gray-600">Brighten your smile with our whitening services.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--  DOCTORS  -->
+  <section id="doctors" class="py-20 bg-white text-center">
+    <h2 class="text-4xl font-bold mb-10">Our Doctors</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="p-6 shadow rounded-lg">
+        <h3 class="font-semibold text-lg">Dr. John Mensah</h3>
+        <p class="text-gray-500">Orthodontist</p>
+      </div>
+
+      <div class="p-6 shadow rounded-lg">
+        <h3 class="font-semibold text-lg">Dr. Enoch Smith</h3>
+        <p class="text-gray-500">Dentist</p>
+      </div>
+
+      <div class="p-6 shadow rounded-lg">
+        <h3 class="font-semibold text-lg">Dr. Alex Brown</h3>
+        <p class="text-gray-500">Surgeon</p>
+      </div>
+    </div>
+  </section>
+
+  <!--BLOG -->
+  <section id="blog" class="py-20 bg-gray-100 text-center">
+    <h2 class="text-4xl font-bold mb-10">Blog</h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="bg-white p-6 rounded shadow">
+        <h3 class="font-semibold mb-2">Dental Tips</h3>
+        <p class="text-gray-600">How to keep your teeth healthy.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded shadow">
+        <h3 class="font-semibold mb-2">Oral Hygiene</h3>
+        <p class="text-gray-600">Best practices for daily care.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded shadow">
+        <h3 class="font-semibold mb-2">New Technology</h3>
+        <p class="text-gray-600">Latest trends in dentistry.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-white text-center">
+    <h2 class="text-4xl font-bold mb-6">Contact Us</h2>
+
+    <form class="max-w-xl mx-auto space-y-4 px-6">
+      <input type="text" placeholder="Your Name" class="w-full border p-3 rounded">
+      <input type="email" placeholder="Your Email" class="w-full border p-3 rounded">
+      <textarea placeholder="Message" class="w-full border p-3 rounded h-32"></textarea>
+
+      <button class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-full w-full">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#1e3a8a] text-white text-center py-6">
+    <p>© 2026 Dentacare. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
